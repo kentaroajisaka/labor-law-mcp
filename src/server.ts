@@ -12,7 +12,7 @@ export function createServer(): McpServer {
   const server = new McpServer(
     {
       name: 'labor-law-mcp',
-      version: '0.2.0',
+      version: '0.3.0',
     },
     {
       instructions: `日本の労働・社会保険法令と行政通達の原文を取得するMCPサーバーです。
