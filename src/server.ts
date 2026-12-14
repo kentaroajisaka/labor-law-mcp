@@ -1,6 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { registerGetLawTool } from './tools/get-law.js';
 import { registerSearchLawTool } from './tools/search-law.js';
+import { registerSearchLawTextTool } from './tools/search-law-text.js';
 import { registerSearchMhlwTsutatsuTool } from './tools/search-mhlw-tsutatsu.js';
 import { registerGetMhlwTsutatsuTool } from './tools/get-mhlw-tsutatsu.js';
 import { registerSearchJaishTsutatsuTool } from './tools/search-jaish-tsutatsu.js';
@@ -84,6 +85,7 @@ export function createServer(): McpServer {
   // 法令ツール（e-Gov API v2）
   registerGetLawTool(server);       // get_law: 条文取得
   registerSearchLawTool(server);    // search_law: 法令キーワード検索
+  registerSearchLawTextTool(server); // search_law_text: 法令本文のキーワード検索
 
   // 厚労省通達ツール（法令等データベース）
   registerSearchMhlwTsutatsuTool(server);  // search_mhlw_tsutatsu: 通達検索
