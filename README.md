@@ -20,7 +20,8 @@ Claude が労務の質問に回答する際、**条文や通達のハルシネ�
 | ツール | 説明 |
 |---|---|
 | `get_law` | e-Gov法令APIから条文を取得。法令名 + 条番号で指定 |
-| `search_law` | キーワードで法令を検索 |
+| `search_law` | 法令名（略称・一部でも可）で法令を検索 |
+| `search_law_text` | 法令本文の言葉で条文を検索（条・項の位置と get_law への渡し方を返す） |
 | `search_mhlw_tsutatsu` | 厚労省法令等DBから通達をキーワード検索 |
 | `get_mhlw_tsutatsu` | 厚労省通達の本文を取得。data_idで指定 |
 | `search_jaish_tsutatsu` | JAISH安全衛生情報センターから安衛通達を検索 |
