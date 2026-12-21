@@ -1,6 +1,7 @@
 {
   "name": "labor-law-mcp",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "mcpName": "io.github.kentaroajisaka/labor-law-mcp",
   "description": "MCP server for Japanese labor & social insurance law — e-Gov API, MHLW 通達, JAISH 安衛通達",
   "type": "module",
   "main": "dist/index.js",
