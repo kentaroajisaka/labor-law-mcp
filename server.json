@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kentaroajisaka/labor-law-mcp",
+  "description": "Japanese labor & social insurance law MCP: e-Gov statutes, MHLW and JAISH safety circulars",
+  "repository": {
+    "url": "https://github.com/kentaroajisaka/labor-law-mcp",
+    "source": "github",
+    "id": "1171533361"
+  },
+  "version": "0.3.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "labor-law-mcp",
+      "version": "0.3.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
